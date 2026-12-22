@@ -141,6 +141,10 @@
     }
 }
 
+.prose a {
+    @apply text-amber-600 dark:text-amber-400 underline;
+}
+
 .prose h3::before {
     content: '> ';
     color: #F59E0B;
