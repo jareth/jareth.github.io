@@ -12,7 +12,7 @@
   "devDependencies": {
     "@11ty/eleventy": "^3.1.8",
     "@11ty/eleventy-navigation": "^1.0.5",
-    "@11ty/eleventy-plugin-rss": "^3.0.0",
+    "@11ty/eleventy-plugin-rss": "^4.0.1",
     "@fullhuman/postcss-purgecss": "^9.1.0",
     "@tailwindcss/postcss": "^4.3.5",
     "clean-webpack-plugin": "^4.0.0",
